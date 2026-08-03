@@ -24,5 +24,5 @@ New plugins land in the same marketplace over time - run `/plugin marketplace up
 ## Find me
 
 - LinkedIn: [/in/thomas-schenkelberg/](https://www.linkedin.com/in/thomas-schenkelberg/)
-- Practice: [cfo-team.de](https://cfo-team.de)
+- Practice: [thomas-schenkelberg.de](https://www.thomas-schenkelberg.de)
 - Email: thomas@cfo-team.de
