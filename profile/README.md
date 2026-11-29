@@ -1,8 +1,8 @@
 # Thomas Schenkelberg
 
-A fractional CFO who helps tech companies (30 - 500 employees) put AI to work in finance and operations. Practical implementer, not theorist.
+I teach finance teams and tax firms to build AI into their daily work, and I work as a fractional CFO for a few tech companies. Finance person, no developer: everything here was built with Claude Code.
 
-This GitHub organisation hosts the tools and plugins I build for that work - some open-source as funnel pieces for the broader Claude Code community, the rest private and licensed to engaged clients.
+This GitHub organisation hosts the tools and plugins that come out of that work. The public ones are free to use.
 
 ## Install the Claude Code plugins
 
@@ -19,8 +19,6 @@ New plugins land in the same marketplace over time - run `/plugin marketplace up
 
 - **[marketplace](https://github.com/thomas-schenkelberg/marketplace)** *(public, MIT)* - the Claude Code plugin marketplace. One install command, every plugin I publish.
 - **[claude-code-wrap-up-plugin](https://github.com/thomas-schenkelberg/claude-code-wrap-up-plugin)** *(public, MIT)* - the first plugin in the marketplace. End-of-session housekeeping: commits and pushes your work, keeps each project's tracker / PRD / agent-instructions current, and reviews the session for memory. One command (`/wrap-up`), zero ceremony.
-- **`cfo-toolkit-*`** *(private, per-client)* - production plugins for finance and operations workflows: monthly close support, board-pack drafting, multi-entity reconciliation, and similar. Access is granted on a per-client basis through the engagement.
-
 ## Find me
 
 - LinkedIn: [/in/thomas-schenkelberg/](https://www.linkedin.com/in/thomas-schenkelberg/)
