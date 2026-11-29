@@ -4,21 +4,11 @@ I teach finance teams and tax firms to build AI into their daily work, and I wor
 
 This GitHub organisation hosts the tools and plugins that come out of that work. The public ones are free to use.
 
-## Install the Claude Code plugins
-
-Everything I publish for Claude Code lives in one marketplace. Add it once, install whichever plugin you want:
-
-```
-/plugin marketplace add thomas-schenkelberg/marketplace
-/plugin install wrap-up@thomas-schenkelberg
-```
-
-New plugins land in the same marketplace over time - run `/plugin marketplace update thomas-schenkelberg` to refresh.
-
 ## What lives here
 
-- **[marketplace](https://github.com/thomas-schenkelberg/marketplace)** *(public, MIT)* - the Claude Code plugin marketplace. One install command, every plugin I publish.
-- **[claude-code-wrap-up-plugin](https://github.com/thomas-schenkelberg/claude-code-wrap-up-plugin)** *(public, MIT)* - the first plugin in the marketplace. End-of-session housekeeping: commits and pushes your work, keeps each project's tracker / PRD / agent-instructions current, and reviews the session for memory. One command (`/wrap-up`), zero ceremony.
+- **[marketplace](https://github.com/thomas-schenkelberg/marketplace)** *(public, MIT)* - the Claude Code plugin marketplace for what I publish.
+- **[claude-code-wrap-up-plugin](https://github.com/thomas-schenkelberg/claude-code-wrap-up-plugin)** *(public, MIT, archived November 2026)* - end-of-session housekeeping for Claude Code. Claude Code now does most of it on its own, so the plugin is no longer maintained. Existing installs keep working.
+
 ## Find me
 
 - LinkedIn: [/in/thomas-schenkelberg/](https://www.linkedin.com/in/thomas-schenkelberg/)
