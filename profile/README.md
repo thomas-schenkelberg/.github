@@ -7,7 +7,6 @@ This GitHub organisation hosts the tools and plugins that come out of that work.
 ## What lives here
 
 - **[marketplace](https://github.com/thomas-schenkelberg/marketplace)** *(public, MIT)* - the Claude Code plugin marketplace for what I publish.
-- **[claude-code-wrap-up-plugin](https://github.com/thomas-schenkelberg/claude-code-wrap-up-plugin)** *(public, MIT, archived November 2026)* - end-of-session housekeeping for Claude Code. Claude Code now does most of it on its own, so the plugin is no longer maintained. Existing installs keep working.
 
 ## Find me
 
